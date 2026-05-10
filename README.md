@@ -270,3 +270,4 @@ PDFs are saved to `reports/` folder and opened automatically.
 - [x] Alembic migrations
 - [x] Seed data script
 - [x] README with full setup instructions
+# Motel-Supervision-Management-System
